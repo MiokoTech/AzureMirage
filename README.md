@@ -30,8 +30,8 @@
 
 ## References
 - Mugen fighter documentation ([M.U.G.E.N Documentation](https://mugen-net.work/wiki/index.php/Category:M.U.G.E.N_Documentation]))
-- AVM2 Implementation ([avmplus](https://github.com/adobe/avmplus]))
-- AVM2 Spec Documentation [https://github.com/fallending/swfplayer-x/blob/master/doc/avm2overview.pdf](https://github.com/fallending/swfplayer-x/blob/master/doc/avm2overview.pdf)
+- AVM2 Implementation ([avmplus](https://github.com/adobe/avmplus))
+- AVM2 Spec Documentation [PDF](https://github.com/fallending/swfplayer-x/blob/master/doc/avm2overview.pdf)
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="">
 </p>
