@@ -1,0 +1,71 @@
+PROPRIETARY SOFTWARE LICENSE — FREEWARE & MODDING TERMS
+
+Azure Mirage: Chord of Lyra
+Copyright (c) 2027 MiokoTech. All Rights Reserved.
+
+1. OWNERSHIP & PROPRIETARY RIGHTS
+This project, including all original source code, UI packs,
+graphics, audio, configuration files, and documentation (collectively, the
+"Software", excluding third-party components in Section 5 and any standalone
+module carrying its own separate license header), is the closed-source
+proprietary property of MiokoTech.
+
+2. CORE SOFTWARE USE & SHARING
+Official builds of Azure Mirage: Chord of Lyra are free for personal, non-commercial use.
+
+You ARE freely permitted to:
+  (a) Play the Software free of charge on your devices;
+  (b) Share, re-upload, or mirror unmodified official APK builds on websites,
+      file hosts, or community channels, provided the build is 100% unaltered,
+      shared completely free of charge (no paywalls or paid access), and
+      clearly credited to MiokoTech, non-commercial community tournaments.
+
+You may NOT, without prior written permission from MiokoTech:
+  (a) Sell, rent, paywall, or use the Software for commercial purposes;
+  (b) Decompile, reverse-engineer, patch, or redistribute modified APKs or
+      native (.so) engine binaries;
+  (c) Copy, leak, or redistribute the private source code;
+  (d) Extract or reuse built-in original MiokoTech or contributor assets in
+      other games or standalone asset packs;
+  (e) Rebrand the Software as your own or remove copyright, license, or credit
+      notices.
+
+3. MODDING & COMMUNITY CONTENT
+Users are freely permitted to create, customize, and share external add-ons
+("Mods")—such as custom fighters, stages, palettes, BGM/audio packs, shaders,
+and custom rosters (e.g., character.amd, arcade.amd) via the game's external
+data directory, subject to the following rules:
+  (a) Free & Non-Commercial: Mods must be shared free of charge. Selling mods
+      or locking downloads behind paywalls is prohibited.
+  (b) External Data Only: Mods may only add or edit external user data files.
+      Modifying the base APK or native .so libraries is prohibited.
+  (c) Fair Play & Online Integrity: Bypassing online integrity checks,
+      tampering with netcode, or using modified/cheat data online is
+      prohibited.
+  (d) No Asset Ripping: Do not extract or redistribute MiokoTech's or
+      contributors' built-in assets outside the Software.
+  (e) Honest Attribution: Do not present unofficial mods or repacks as
+      official MiokoTech releases, and never strip existing credits.
+  (f) Creator Responsibility: Mod creators are solely responsible for their
+      content, third-party IP compliance, and file safety. MiokoTech reserves
+      the right to revoke permission for any mod that violates these terms.
+
+4. CONTRIBUTORS
+The following contributor(s) have contributed original assets to Azure Mirage:
+Chord of Lyra, which are included in the Software under these same proprietary
+terms and may not be extracted or redistributed without prior written
+permission:
+  - Bakinayo70 — Base Effects (SWF Fighter Hitspark SFX) & Story Scripts
+  - Ajril Raska — Original Background Music
+
+5. THIRD-PARTY COMPONENTS
+Third-party libraries, fonts, shaders, and components included in the Software
+are governed by their respective licenses. Full attributions and license texts
+are listed in THIRD_PARTY_NOTICES.txt (viewable in-game under License ->
+Third-Party Notices).
+
+6. DISCLAIMER OF WARRANTY & LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL MIOKOTECH OR ITS CONTRIBUTORS BE LIABLE FOR ANY
+DAMAGES, DATA LOSS, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE
+OR ANY EXTERNAL USER-LOADED MODS.
